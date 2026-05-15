@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoCreaciones - Productos Reciclados</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Estilos personalizados adicionales si son necesarios, Tailwind maneja la mayoría */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0fdf4; /* Fondo verde muy claro, ecológico */
+        }
+        /* Añadiendo la fuente Inter de Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-green-700 text-white shadow-md">
+        <div class="container mx-auto px-4 py-6 text-center">
+            <h1 class="text-4xl font-bold mb-2">EcoCreaciones</h1>
+            <p class="text-lg text-green-100">Dando nueva vida a los materiales. Productos 100% reciclados.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-semibold text-green-800 mb-4">Nuestra Colección Sostenible</h2>
+            <p class="max-w-2xl mx-auto text-gray-600">Descubre nuestros productos únicos, elaborados con pasión y compromiso ambiental. Cada pieza cuenta una historia de transformación y cuidado por nuestro planeta.</p>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <!-- Product 1 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105">
+                <div class="h-64 bg-gray-200 relative">
+                    <!-- Placeholder de imagen. Puedes reemplazar la URL de 'src' con tus propias imágenes -->
+                    <img src="https://placehold.co/600x400/22c55e/ffffff?text=Imagen+Producto+1" alt="Producto Reciclado 1" class="w-full h-full object-cover">
+                    <div class="absolute top-0 right-0 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">
+                        Nuevo
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Lámpara "Luz Eterna"</h3>
+                    <p class="text-gray-600 mb-4 line-clamp-3">
+                        Lámpara de mesa artesanal creada a partir de botellas de vidrio recuperadas y madera de pallets. Emite una luz cálida y acogedora, perfecta para cualquier rincón de tu hogar.
+                    </p>
+                    <div class="flex justify-between items-center mt-4">
+                        <span class="text-lg font-bold text-green-700">$45.00</span>
+                        <button class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg transition-colors duration-200">Ver Detalles</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105">
+                <div class="h-64 bg-gray-200 relative">
+                    <!-- Placeholder de imagen -->
+                    <img src="https://placehold.co/600x400/16a34a/ffffff?text=Imagen+Producto+2" alt="Producto Reciclado 2" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Bolso "Urbano Eco"</h3>
+                    <p class="text-gray-600 mb-4 line-clamp-3">
+                        Bolso resistente y estilizado confeccionado con lona de camión reciclada y forro de algodón orgánico. Ideal para el día a día, con múltiples compartimentos interiores.
+                    </p>
+                    <div class="flex justify-between items-center mt-4">
+                        <span class="text-lg font-bold text-green-700">$32.50</span>
+                        <button class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg transition-colors duration-200">Ver Detalles</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105">
+                <div class="h-64 bg-gray-200 relative">
+                    <!-- Placeholder de imagen -->
+                    <img src="https://placehold.co/600x400/15803d/ffffff?text=Imagen+Producto+3" alt="Producto Reciclado 3" class="w-full h-full object-cover">
+                    <div class="absolute top-0 right-0 bg-yellow-500 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">
+                        Popular
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Macetero "Raíces"</h3>
+                    <p class="text-gray-600 mb-4 line-clamp-3">
+                        Set de 3 maceteros geométricos fabricados con plástico 100% reciclado (tapitas y envases). Su diseño moderno resalta la belleza de tus plantas de interior.
+                    </p>
+                    <div class="flex justify-between items-center mt-4">
+                        <span class="text-lg font-bold text-green-700">$18.00</span>
+                        <button class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg transition-colors duration-200">Ver Detalles</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-2xl font-semibold mb-4">EcoCreaciones</h3>
+            <p class="text-gray-400 mb-4">Transformando residuos en recursos. Ayúdanos a cuidar el medio ambiente.</p>
+            <div class="flex justify-center space-x-4 mb-4">
+                <!-- Enlaces de redes sociales ficticios -->
+                <a href="#" class="text-gray-400 hover:text-white transition-colors">Instagram</a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors">Facebook</a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors">Contacto</a>
+            </div>
+            <p class="text-gray-500 text-sm">&copy; 2026 EcoCreaciones. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
